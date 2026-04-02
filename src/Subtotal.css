@@ -1,0 +1,42 @@
+.subtotal {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 300px;
+  height: 140px;
+  padding: 20px;
+  background-color: #f3f3f3;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+}
+
+.subtotal > button {
+  background: #ffd814;
+  border-radius: 6px;
+  width: 100%;
+  height: 35px;
+  border: 1px solid;
+  margin-top: 10px;
+  border-color: #fcd200;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.subtotal > button:hover {
+  background: #f7ca00;
+}
+
+.subtotal__gift {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.subtotal__gift > input {
+  margin-right: 5px;
+}
+
+.subtotal p {
+  margin: 0;
+  font-size: 16px;
+} 

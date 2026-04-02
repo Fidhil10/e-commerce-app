@@ -1,0 +1,106 @@
+.login {
+  background-color: rgba(90, 76, 89, 0.007);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ✅ SMALL LOGO */
+.login .logo {
+  width: 90px;           /* smaller */
+  margin-bottom: 15px;
+  object-fit: contain;
+  display: block;
+}
+
+/* ✅ BIGGER & CLEAN BOX */
+.login .container {
+  width: min(350px, 95%);   /* FIXED (was 150px ❌) */
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  padding: 25px;            /* more spacing */
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* ❌ FIXED SELECTOR BUG */
+.login .container > h1 {
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* ❌ FIXED SELECTOR BUG */
+.login .container > form > h5 {
+  margin-bottom: 5px;
+}
+
+/* INPUT */
+.login .container > form > input {
+  height: 42px;
+  margin-bottom: 14px;
+  background-color: rgb(235, 224, 224);
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding-left: 10px;
+  font-size: 15px;
+}
+
+/* TEXT */
+.login .container > p {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #555;
+  line-height: 1.4;
+}
+
+/* BUTTONS */
+.login .signInButton,
+.login .registerButton {
+  border-radius: 6px;
+  width: 100%;
+  min-height: 42px;
+  border: 1px solid transparent;
+  margin-top: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* SIGN IN */
+.login .signInButton {
+  background: #0066cc;
+  color: #fff;
+  border-color: #0053a4;
+}
+
+.login .signInButton:hover {
+  background: #0052a5;
+}
+
+/* REGISTER */
+.login .registerButton {
+  background: #f0c14b;
+  color: #111;
+  border-color: #a88734;
+}
+
+.login .registerButton:hover {
+  background: #e2b43e;
+}
+
+/* LINKS */
+.login a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+.login a:hover {
+  text-decoration: underline;
+}

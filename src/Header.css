@@ -1,0 +1,83 @@
+.header {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  background-color: #131921;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* LOGO */
+.header__logo {
+  width: 80px;
+  height: fit-content;
+  object-fit: contain;
+  margin: 0 20px;
+}
+
+/* LOCATION */
+.header__location {
+  display: flex;
+  align-items: center;
+  color: white;
+  margin-right: 10px;
+}
+
+.location__icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  margin-right: 5px;
+}
+
+.header__locationText {
+  display: flex;
+  flex-direction: column;
+  font-size: 12px;
+}
+
+/* SEARCH */
+.header__search {
+  display: flex;
+  flex: 1;
+}
+
+.header__searchInput {
+  width: 100%;
+  height: 12px;
+  padding: 10px;
+  border: none;
+}
+
+.header__searchIcon {
+  padding: 5px;
+  height: 22px !important;
+  background-color: #cd9042;
+}
+
+/* NAV */
+.header__nav {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+/* NAV ITEMS */
+.header__option {
+  display: flex;
+  flex-direction: column;
+  margin: 0 10px;
+  color: white;
+  font-size: 12px;
+}
+
+/* BASKET */
+.header__optionBasket {
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.header__basketCount {
+  margin-left: 5px;
+}

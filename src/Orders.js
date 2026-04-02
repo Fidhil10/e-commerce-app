@@ -1,0 +1,54 @@
+import React from 'react';
+import './Order.css';
+import moment from "moment";
+import CheckoutProduct from "./Checkoutproduct";
+import { NumericFormat } from "react-number-format";
+
+function Order({ order }) {
+
+  // ✅ ADD THIS (VERY IMPORTANT)
+  if (!order || !order.data) {
+    return null;
+  }
+
+  return (
+    <div className='order'>
+      <h2>Order</h2>
+
+      <p>
+        {moment.unix(order.data.created).format("MMMM Do YYYY, h:mma")}
+      </p>
+
+      <p className="order__id">
+        <small>{order.id}</small>
+      </p>
+
+      {/* Items */}
+      {order.data.basket?.map(item => (
+        <CheckoutProduct
+          key={item.id}
+          id={item.id}
+          title={item.title}
+          image={item.image}
+          price={item.price}
+          rating={item.rating}
+          hideButton
+        />
+      ))}
+
+      {/* Total */}
+      <NumericFormat
+        value={(order.data.amount || 0) / 100}
+        displayType="text"
+        thousandSeparator
+        decimalScale={2}
+        prefix="₹"
+        renderText={(value) => (
+          <h3 className="order__total">Order Total: {value}</h3>
+        )}
+      />
+    </div>
+  );
+}
+
+export default Order;

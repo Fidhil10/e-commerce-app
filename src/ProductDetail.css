@@ -1,0 +1,31 @@
+.productDetail {
+  display: flex;
+  margin: 24px;
+  gap: 24px;
+}
+.productDetail img {
+  width: 400px;
+  border-radius: 12px;
+}
+.productDetail__info {
+  max-width: 500px;
+}
+.productDetail__info h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+.productDetail__info p {
+  margin: 8px 0;
+}
+.productDetail__info .price {
+  font-size: 24px;
+  font-weight: 700;
+}
+.productDetail__info button {
+  margin-top: 16px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #f0c14b;
+  border: 1px solid #a88734;
+  cursor: pointer;
+}

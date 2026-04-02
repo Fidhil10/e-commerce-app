@@ -1,0 +1,47 @@
+.checkout {
+  display: flex;
+  padding: 20px;
+  background-color: #ffffff;
+  height: max-content;
+}
+
+/* LEFT SIDE */
+.checkout__left {
+  flex: 0.7;
+  margin-right: 20px;
+}
+
+/* 🔥 FIX BIG IMAGE HERE */
+.checkout__ad {
+  width: 100px;
+  max-height: 200px;   /* controls height */
+  object-fit: cover;   /* crop nicely */
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+/* TITLE */
+.checkout__title {
+  margin-right: 10px;
+  padding: 10px;
+  border-bottom: 1px solid lightgray;
+}
+
+/* RIGHT SIDE */
+.checkout__right {
+  flex: 0.3;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* TEXT */
+.checkout h3 {
+  margin-left: 10px;
+  font-weight: 500;
+}
+
+.checkout p {
+  margin-left: 10px;
+  color: #555;
+}

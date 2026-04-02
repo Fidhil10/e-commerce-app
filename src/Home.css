@@ -1,0 +1,33 @@
+.home {
+  display: flex;
+  justify-content: center;
+  background-color: #eaeded;
+}
+
+/* container */
+.home__container {
+  width: 100%;
+  max-width: 1500px;
+  position: relative;
+}
+
+/* 🔥 BANNER */
+.home__image {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+
+  /* gradient fade like Amazon */
+  mask-image: linear-gradient(to bottom, rgba(0,0,0,1), rgba(0,0,0,0));
+
+  z-index: 1;
+}
+
+/* 🔥 PRODUCTS ON TOP */
+.home__row {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: -150px;   /* overlap */
+  padding: 0 10px;
+  z-index: 2;
+}
